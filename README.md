@@ -1,2 +1,2 @@
 # TCP-IP
-[Assista em] https://youtu.be/JVVEzeQfcrc?si=oFRzUbosxxwAOOdd
+Assista em: https://youtu.be/JVVEzeQfcrc?si=oFRzUbosxxwAOOdd
