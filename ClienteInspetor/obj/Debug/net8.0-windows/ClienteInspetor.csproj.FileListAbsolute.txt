@@ -1,0 +1,14 @@
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\bin\Debug\net8.0-windows\ClienteInspetor.exe
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\bin\Debug\net8.0-windows\ClienteInspetor.deps.json
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\bin\Debug\net8.0-windows\ClienteInspetor.runtimeconfig.json
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\bin\Debug\net8.0-windows\ClienteInspetor.dll
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\bin\Debug\net8.0-windows\ClienteInspetor.pdb
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ClienteInspetor.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ClienteInspetor.AssemblyInfoInputs.cache
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ClienteInspetor.AssemblyInfo.cs
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ClienteInspetor.csproj.CoreCompileInputs.cache
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ClienteInspetor.dll
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\refint\ClienteInspetor.dll
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ClienteInspetor.pdb
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ClienteInspetor.genruntimeconfig.cache
+c:\Users\victo\OneDrive\Desktop\DesenvolvimentoTCPIP\ClienteInspetor\obj\Debug\net8.0-windows\ref\ClienteInspetor.dll
